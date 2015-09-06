@@ -2,9 +2,9 @@
 
 | HTTP method | Endpoint | Description |
 |-------------|----------|-------------|
-| `GET` | `/library` | Returns a collection of all songs in the library, sorted alphabetically. |
+| `GET` | `/library` | Returns a collection of all songs in the library, sorted alphabetically. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 | `GET` | `/library/:id/art` | Returns an image with album art for a song that's specified by the `id` parameter. |
-| `GET` | `/player/queue` | Returns collection of songs that are currently in player queue. |
+| `GET` | `/player/queue` | Returns collection of songs that are currently in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 
 # socket.io API
 
@@ -14,23 +14,23 @@ Send this events to the server.
 | Event | Action | Description |
 |-------|--------|-------------|
 | `library` | `shuffle-all` | Clears the queue and adds every songs in the library in random order. |
-| `player` | `play` | Starts or resumes the player |
-| `player` | `previous` | Plays previous song |
-| `player` | `next` | Plays next song |
-| `player` | `mute` | Toggles player volume |
-| `player` | `stop` | Stops the player |
-| `player` | `repeat` | Toggles player repeat function |
-| `player` | `volume-change` | Sets players volume where `details.volume` is integer between 0 and 100 (percentage) |
-| `player` | `get-status` | Sends player status to the client |
+| `player` | `play` | Starts or resumes the player. |
+| `player` | `previous` | Plays previous song. |
+| `player` | `next` | Plays next song. |
+| `player` | `mute` | Toggles player volume. |
+| `player` | `stop` | Stops the player. |
+| `player` | `repeat` | Toggles player repeat function. |
+| `player` | `volume-change` | Sets players volume where `details.volume` is integer between 0 and 100 (percentage). |
+| `player` | `get-status` | Sends player status to the client. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
 
 ## Client API
 Listen to this events.
 
 | Event | Action | Description |
 |-------|--------|-------------|
-| `player` | `get-status` | Sends player status in `details.status` object |
-| `player` | `get-queue` | Sends collection of songs in player queue |
-| `library` | `scanning-progress` | Sends information about library scanning progress |
+| `player` | `get-status` | Sends player status in `details.status` object. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
+| `player` | `get-queue` | Sends collection of songs in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
+| `library` | `scanning-progress` | Sends information about library scanning progress. See [example](https://github.com/Deseteral/oudjo/wiki/API#scanning-progress). |
 
 # API examples
 
