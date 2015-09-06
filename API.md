@@ -1,6 +1,4 @@
-# API
-
-## REST API
+# REST API
 
 | HTTP method | Endpoint | Description |
 |-------------|----------|-------------|
@@ -8,9 +6,9 @@
 | `GET` | `/library/:id/art` | Returns an image with album art for a song that's specified by the `id` parameter. |
 | `GET` | `/player/queue` | Returns collection of songs that are currently in player queue. |
 
-## socket.io API
+# socket.io API
 
-### Server API
+## Server API
 Send this events to the server.
 
 | Event | Action | Description |
@@ -25,7 +23,7 @@ Send this events to the server.
 | `player` | `volume-change` | Sets players volume where `details.volume` is integer between 0 and 100 (percentage) |
 | `player` | `get-status` | Sends player status to the client |
 
-### Client API
+## Client API
 Listen to this events.
 
 | Event | Action | Description |
@@ -34,9 +32,9 @@ Listen to this events.
 | `player` | `get-queue` | Sends collection of songs in player queue |
 | `library` | `scanning-progress` | Sends information about library scanning progress |
 
-## API examples
+# API examples
 
-### Collection of songs
+## Collection of songs
 ```json
 [
   {
@@ -77,7 +75,7 @@ Listen to this events.
 ]
 ```
 
-### Player status
+## Player status
 If there's no song loaded, `song` will be `undefined`.
 ```json
 {
@@ -100,7 +98,7 @@ If there's no song loaded, `song` will be `undefined`.
 }
 ```
 
-### Scanning progress
+## Scanning progress
 ```json
 {
   "isScanning": true,
