@@ -2,6 +2,7 @@
 
 | HTTP method | Endpoint | Description |
 |-------------|----------|-------------|
+| `GET` | `/settings` | Returns JSON with app settings. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
 | `GET` | `/library` | Returns a collection of all songs in the library, sorted alphabetically. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 | `GET` | `/library/:id/art` | Returns an image with album art for a song that's specified by the `id` parameter. |
 | `GET` | `/library/shuffle-all` | Clears the queue and adds every song in the library in random order. |
@@ -22,6 +23,7 @@ Send this events to the server.
 
 | Event | Action | Description |
 |-------|--------|-------------|
+| `core` | `get-settings` | Requests settings to be sent to the client. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
 | `library` | `shuffle-all` | Clears the queue and adds every songs in the library in random order. |
 | `player` | `play` | Starts or resumes the player. |
 | `player` | `previous` | Plays previous song. |
@@ -37,6 +39,7 @@ Listen to this events.
 
 | Event | Action | Description |
 |-------|--------|-------------|
+| `core` | `get-settings` | Delivers current app settings in `details.settings`. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
 | `player` | `get-status` | Sends player status in `details.status` object. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
 | `player` | `get-queue` | Sends collection of songs in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 | `library` | `scanning-progress` | Sends information about library scanning progress. See [example](https://github.com/Deseteral/oudjo/wiki/API#scanning-progress). |
@@ -114,5 +117,15 @@ If there's no song loaded, `song` will be `undefined`.
   "filesToScan": 265,
   "currentFile": 184,
   "progress": 69
+}
+```
+
+## Settings
+```json
+{
+  "window-width": 1280,
+  "window-height": 854,
+  "port": 5470,
+  "database-path": "/home/username/Music"
 }
 ```
