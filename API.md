@@ -2,19 +2,19 @@
 
 | HTTP method | Endpoint | Description |
 |-------------|----------|-------------|
-| `GET` | `/settings` | Returns JSON with app settings. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
-| `GET` | `/library` | Returns a collection of all songs in the library, sorted alphabetically. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
-| `GET` | `/library/:id/art` | Returns an image with album art for a song that's specified by the `id` parameter. |
-| `GET` | `/library/shuffle-all` | Clears the queue and adds every song in the library in random order. |
-| `GET` | `/player/play` | Starts or resumes the player. |
-| `GET` | `/player/previous` | Plays previous song. |
-| `GET` | `/player/next` | Plays next song. |
-| `GET` | `/player/mute` | Toggles player volume. |
-| `GET` | `/player/stop` | Stops the player. |
-| `GET` | `/player/repeat` | Toggles player repeat function. |
-| `GET` | `/player/status` | Returns player status. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
-| `GET` | `/player/queue` | Returns collection of songs that are currently in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
-| `POST` | `/player/volume` | Sets new volume, send in request body. e.g. `volume=55` sets the volume to 55%. |
+| `GET` | `/api/settings` | Returns JSON with app settings. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
+| `GET` | `/api/library` | Returns a collection of all songs in the library, sorted alphabetically. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
+| `GET` | `/api/library/:id/art` | Returns an image with album art for a song that's specified by the `id` parameter. |
+| `GET` | `/api/library/shuffle-all` | Clears the queue and adds every song in the library in random order. |
+| `GET` | `/api/player/play` | Starts or resumes the player. |
+| `GET` | `/api/player/previous` | Plays previous song. |
+| `GET` | `/api/player/next` | Plays next song. |
+| `GET` | `/api/player/mute` | Toggles player volume. |
+| `GET` | `/api/player/stop` | Stops the player. |
+| `GET` | `/api/player/repeat` | Toggles player repeat function. |
+| `GET` | `/api/player/status` | Returns player status. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
+| `GET` | `/api/player/queue` | Returns collection of songs that are currently in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
+| `POST` | `/api/player/volume` | Sets new volume, send in request body. e.g. `volume=55` sets the volume to 55%. |
 
 # socket.io API
 
