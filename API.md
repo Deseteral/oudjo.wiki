@@ -33,6 +33,7 @@ Send this events to the server.
 | `player` | `repeat` | Toggles player repeat function. |
 | `player` | `volume-change` | Sets players volume where `details.volume` is integer between 0 and 100 (percentage). |
 | `player` | `get-status` | Sends player status to the client. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
+| `player` | `get-queue` | Sends collection of songs in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 
 ## Client API
 Listen to this events.
