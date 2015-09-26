@@ -25,6 +25,7 @@ Send this events to the server.
 |-------|--------|-------------|
 | `core` | `get-settings` | Requests settings to be sent to the client. See [example](https://github.com/Deseteral/oudjo/wiki/API#settings). |
 | `library` | `shuffle-all` | Clears the queue and adds every songs in the library in random order. |
+| `library` | `get-database` | Request collection of songs that are in library |
 | `player` | `play` | Starts or resumes the player. |
 | `player` | `previous` | Plays previous song. |
 | `player` | `next` | Plays next song. |
@@ -44,6 +45,7 @@ Listen to this events.
 | `player` | `get-status` | Sends player status in `details.status` object. See [example](https://github.com/Deseteral/oudjo/wiki/API#player-status). |
 | `player` | `get-queue` | Sends collection of songs in player queue. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 | `library` | `scanning-progress` | Sends information about library scanning progress. See [example](https://github.com/Deseteral/oudjo/wiki/API#scanning-progress). |
+| `library` | `get-database` | Returns a collection of all songs in the library, sorted alphabetically. See [example](https://github.com/Deseteral/oudjo/wiki/API#collection-of-songs). |
 
 # API examples
 
